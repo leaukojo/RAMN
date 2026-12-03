@@ -182,7 +182,7 @@ jobs:
             enable: "ENABLE_UART"
             disable: "ENABLE_CDC ENABLE_USB"
           - variant: ecua_lpuart1_transport
-            enable: "RAMN_SERIAL_CMD_TRANSPORT_LPUART1"
+            enable: "RAMN_SERIAL_CMD_TRANSPORT_LPUART1 ENABLE_ECUA_HOST_INTERACTION"
             disable: "RAMN_SERIAL_CMD_TRANSPORT_USB_CDC"
           - variant: j1939
             enable: "DEFAULT_TRAFFIC_MODE=TRAFFIC_MODE_J1939"
